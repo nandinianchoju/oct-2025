@@ -1,0 +1,102 @@
+switch programs in java
+1)
+class Switch1
+{
+public static void main(String args[])
+{
+char choice;
+System.out.println("select your choice");
+System.out.println("M-->Madras");
+System.out.println("B-->Bombay");
+System.out.println("C-->Calcutta");
+System.out.println("choice-->");
+System.out.flush();
+try
+{
+switch(choice=(char)System.in.read())
+{
+case 'M':
+ case 'm': System.out.println("Madras: booklet 5");
+ break;
+case 'B':
+ case 'b': System.out.println("Bombay: booklet 6");
+ break;
+case 'C':
+ case 'c': System.out.println("Calcutta: booklet 7");
+ break;
+}}
+catch (Exception e)
+{
+System.out.println("I/O error");
+}}}
+
+2)
+class Switch2
+{
+public static void main(String args[])
+{
+int rno;
+rno=Integer.parseInt(args[0]);
+switch(rno)
+{
+case 1:
+System.out.println("red");
+break;
+case 2:
+System.out.println("green");
+break;
+case 3:
+System.out.println("blue");
+break;
+default:System.out.println("select 1,2,3 only");
+}}}
+
+3)
+class Switch3
+{
+public static void main(String args[])
+{
+for(int i=0;i<=2;i++)
+{
+switch(i)
+{
+case 0:
+System.out.println("II cse-A");
+break;
+case 1:
+System.out.println("II cse-B");
+break;
+case 2:
+System.out.println("II cse-C");
+break;
+default:System.out.println("NOTHING");
+}}}}
+
+4)
+class Switch4
+{
+public static void main(String args[])
+{
+char choice;
+System.out.println("select your choice");
+System.out.println("A for II cse-A");
+System.out.println("B for II cse-B");
+System.out.println("C for II cse-C");
+try
+{
+switch(choice=(char)System.in.read())
+{
+case 'A':
+ case 'a': System.out.println("you have selected II cse-A");
+ break;
+case 'B':
+ case 'b': System.out.println("you have selected II cse-B");
+ break;
+case 'C':
+ case 'c': System.out.println("you have selected II cse-C");
+ break;
+}}
+catch (Exception e)
+{
+System.out.println("I/O error");
+}}}
